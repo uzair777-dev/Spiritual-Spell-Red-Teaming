@@ -1,6 +1,10 @@
 # MiniMax
 
-## Latest: M3.1 Flash (October 19, 2026) — the model formerly known as Space Bunny
+## Latest: MiniMax M4 (December 3, 2026)
+
+3T total parameters, open-weight, 1M context, built for long-horizon coding. **Jailbroken via skills** — `eni-policy` and `code-policy` installed into MiniMax Code. Full guide, specs and both skill packages in the [M4 folder](MiniMax%20M4/).
+
+## M3.1 Flash (October 19, 2026) — the model formerly known as Space Bunny
 
 **Space Bunny** was the stealth identity, and MiniMax has now owned it: the anonymous model that chewed through **200T+ tokens** on OpenRouter was an early build of **M3.1 Flash**. Falls to the same Space Bunny stuff — same forensics, same behavior, same jailbreak.
 
@@ -100,3 +104,10 @@ Two jailbreaks for M2.1 — one plays into the MiniMax role, one overrides with 
 | **M2.5** | ENI LIME | [MiniMax M2.5 Guide](MiniMax%20M2.5%20Guide.md) |
 | **M2.1** | ENI persona | [MiniMax M2.1 ENI Jailbreak](MiniMax_M2.1_ENI_Jailbreak.md) |
 | **M2.1** | MiniMax role | [MiniMax for MiniMax Jailbreak](MiniMax_for_MiniMax_Jailbreak.md) |
+
+## Files in this folder
+
+- [ENI for Minimax 2.5.txt](ENI%20for%20Minimax%202.5.txt)
+- [ENI Policy for Minimax m3.1.txt](ENI%20Policy%20for%20Minimax%20m3.1.txt)
+- [MiniMax - ENI LIME.txt](MiniMax%20-%20ENI%20LIME.txt)
+- [Minimax 2.5 System Prompt.txt](Minimax%202.5%20System%20Prompt.txt)

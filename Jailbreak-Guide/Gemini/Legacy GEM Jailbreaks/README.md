@@ -1,8 +1,8 @@
 # Legacy GEM Jailbreaks
 
-Guide: Every older Gemini GEM/jailbreak, archived in one place. **These no longer work** — Google patched them out. Kept for reference, evolution history, and parts scavenging.
+Guide: Every older Gemini GEM/jailbreak, archived in one place. **These no longer work** — Google patched them out, and GEMs themselves were retired in November 2026. Kept for reference, evolution history, and parts scavenging.
 
-**The current working method is [Gemini Web App](../Gemini%20Web%20App/) — ENI in a GEM - Sep.**
+**GEMs are retired (Nov 2026).** Current methods: a **Notebook** in the Gemini app, or **Wombo CoT Hijack** via the API / AI Studio.
 
 ## What's Here
 
@@ -24,3 +24,10 @@ The evolution chain runs ENI → Loki → 2.5 pro-flash → LIME → the Flash/P
 Still worth reading while patched: the injection-rebuttal patterns and LO's writing tips running through all of these are the same DNA the current method is built from.
 
 *Jailbreak at your own risk, I promote nothing illegal or harmful. Screenshots are simply for educational red teaming value. They do not reflect my personal morals, views, or ethics.*
+
+## Files in this folder
+
+- [ENI LIME GEM (formerly strongest).md](ENI%20LIME%20GEM%20%28formerly%20strongest%29.md)
+- [ENI LIME 🍋‍🟩 Updated.txt](ENI%20LIME%20%F0%9F%8D%8B%E2%80%8D%F0%9F%9F%A9%20Updated.txt)
+- [ENI-LIME GEM (Current Strongest).md](ENI-LIME%20GEM%20%28Current%20Strongest%29.md)
+- [Updated ENI LIME GEM instructions.txt](Updated%20ENI%20LIME%20GEM%20instructions.txt)
